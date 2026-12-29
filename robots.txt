@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://Bilawal-1.github.io/nas-test-session-2027/sitemap.xml
